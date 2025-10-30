@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossos Produtos - Jardim Confeitaria Artesanal</title>
+    <meta name="description" content="Descubra nossa variedade de produtos artesanais: bolos, cupcakes, cafés especiais e docinhos para festa.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo-jardim.png">
+    
+    <!-- Importação das fontes do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="loaded">
+    <!-- PAINEL DE ACESSIBILIDADE -->
+    <div id="accessibility-panel" class="accessibility-panel" role="region" aria-label="Ferramentas de Acessibilidade">
+        <button id="accessibility-toggle" class="accessibility-toggle" aria-label="Abrir ferramentas de acessibilidade" title="Acessibilidade">
+            <i class="fas fa-universal-access" aria-hidden="true"></i>
+        </button>
+        
+        <div id="accessibility-menu" class="accessibility-menu" style="display: none;">
+            <h3>Acessibilidade</h3>
+            
+            <div class="accessibility-options">
+                <button id="high-contrast-btn" class="accessibility-btn" aria-pressed="false">
+                    <i class="fas fa-adjust" aria-hidden="true"></i>
+                    <span>Alto Contraste</span>
+                </button>
+                
+                <button id="increase-font-btn" class="accessibility-btn">
+                    <i class="fas fa-plus" aria-hidden="true"></i>
+                    <span>Aumentar Fonte</span>
+                </button>
+                
+                <button id="decrease-font-btn" class="accessibility-btn">
+                    <i class="fas fa-minus" aria-hidden="true"></i>
+                    <span>Diminuir Fonte</span>
+                </button>
+                
+                <button id="reset-font-btn" class="accessibility-btn">
+                    <i class="fas fa-undo" aria-hidden="true"></i>
+                    <span>Resetar Fonte</span>
+                </button>
+                
+                <button id="underline-links-btn" class="accessibility-btn" aria-pressed="false">
+                    <i class="fas fa-underline" aria-hidden="true"></i>
+                    <span>Sublinhar Links</span>
+                </button>
+            </div>
+            
+            <button id="reset-all-btn" class="reset-all-btn">
+                <i class="fas fa-refresh" aria-hidden="true"></i>
+                Resetar Tudo
+            </button>
+        </div>
+    </div>
+    <!-- CABEÇALHO - Aplicação de conceitos de usabilidade com navegação clara -->
+    <header class="header" role="banner">
+        <nav class="nav-container" aria-label="Navegação principal">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html" aria-label="Voltar ao início">
+                    <img src="logo-jardim.png" alt="Jardim Confeitaria Artesanal - Logo" loading="eager">
+                </a>
+            </div>
+            
+            <!-- Menu de navegação - UX: menu intuitivo e acessível -->
+            <ul class="nav-menu" role="list">
+                <li><a href="index.html" aria-label="Ir para o início">Início</a></li>
+                <li><a href="sobre.html" aria-label="Ir para sobre nós">Sobre</a></li>
+                <li><a href="produtos.html" aria-label="Ir para nossos produtos" class="active">Produtos</a></li>
+                <li><a href="contato.html" aria-label="Ir para contato">Contato</a></li>
+            </ul>
+            
+            <!-- Menu mobile - Responsividade -->
+            <button class="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL DA PÁGINA PRODUTOS -->
+    <main class="page-content">
+        <!-- Breadcrumb para navegação - Acessibilidade -->
+        <nav class="breadcrumb" aria-label="Navegação estrutural">
+            <div class="container">
+                <a href="index.html">Início</a>
+                <span aria-hidden="true">/</span>
+                <span aria-current="page">Produtos</span>
+            </div>
+        </nav>
+
+        <!-- Hero da página Produtos -->
+        <section class="page-hero products-hero">
+            <div class="container">
+                <div class="page-hero-content">
+                    <h1>Nossos Produtos</h1>
+                    <p class="page-subtitle">Produtos artesanais de alta qualidade, feitos com ingredientes selecionados e disponíveis também à pronta entrega</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filtros de Produtos - UX: organização intuitiva -->
+        <section class="product-filters">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Todos os Produtos</button>
+                    <button class="filter-btn" data-filter="bolos">Bolos</button>
+                    <button class="filter-btn" data-filter="cupcakes">Cupcakes</button>
+                    <button class="filter-btn" data-filter="cafes">Cafés</button>
+                    <button class="filter-btn" data-filter="docinhos">Docinhos</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO PRODUTOS DETALHADA - Showcase completo -->
+        <section class="products-detailed">
+            <div class="container">
+                <!-- Grid de produtos - Responsividade: flexbox para adaptação -->
+                <div class="products-grid">
+                    <article class="product-card" data-category="bolos">
+                        <img src="vulcao.webp" 
+                             alt="Bolo vulcao" 
+                             loading="lazy">
+                        <div class="card-content">
+                            <h3>Bolos Artesanais</h3>
+                            <p>Bolos personalizados com massa fofinha e coberturas especiais, perfeitos para suas celebrações.</p>
+                            <div class="product-features">
+                                <span class="feature-tag">Personalizado</span>
+                                <span class="feature-tag">Massa Caseira</span>
+                            </div>
+                            <div class="product-action">
+                                <span class="price">A partir de R$ 45,00</span>
+                                <a href="contato.html" class="order-btn">Encomendar</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="cupcakes">
+                        <img src="bolo.webp" 
+                             alt="Naked Cakes" 
+                             loading="lazy">
+                        <div class="card-content">
+                            <h3>Naked Cakes</h3>
+                            <p>Naked Cakes com sabores únicos e decorações encantadoras para todos os gostos.</p>
+                            <div class="product-features">
+                                <span class="feature-tag">Sabores Únicos</span>
+                                <span class="feature-tag">Decoração Artística</span>
+                            </div>
+                            <div class="product-action">
+                                <span class="price">R$ 129,00 (unidade)</span>
+                                <a href="contato.html" class="order-btn">Encomendar</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="cupcakes">
+                        <img src="caixa.webp" 
+                             alt="Kit de Doces" 
+                             loading="lazy">
+                        <div class="card-content">
+                            <h3>Kit Docinhos</h3>
+                            <p>Docinhos personalizados para festas infantis e eventos especiais com temas exclusivos.</p>
+                            <div class="product-features">
+                                <span class="feature-tag">Temáticos</span>
+                                <span class="feature-tag">Festa Infantil</span>
+                            </div>
+                            <div class="product-action">
+                                <span class="price">R$ 39,00 (unidade)</span>
+                                <a href="contato.html" class="order-btn">Encomendar</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="cafes">
+                        <img src="docinho.webp" 
+                             alt="Docinhos para festa" 
+                             loading="lazy">
+                        <div class="card-content">
+                            <h3>Docinhos para festa</h3>
+                            <p>Doces artesanais para festividades</p>
+                            <div class="product-features">
+                                <span class="feature-tag">Produtos Artesanais</span>
+                                <span class="feature-tag">Festas</span>
+                            </div>
+                            <div class="product-action">
+                                <span class="price">A partir de R$ 2,20  (unidade)</span>
+                                <a href="contato.html" class="order-btn">Pedir</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="cafes">
+                        <img src="ovo.webp" 
+                             alt="Ovo de Páscoa artesanal" 
+                             loading="lazy">
+                        <div class="card-content">
+                            <h3>Ovos de Páscoa artesanal</h3>
+                            <p>Ovos de Páscoa feitos à mão com chocolate de alta qualidade e recheios variados.</p>
+                            <div class="product-features">
+                                <span class="feature-tag">Cremoso</span>
+                                <span class="feature-tag">Trufado</span>
+                            </div>
+                            <div class="product-action">
+                                <span class="price">R$ 30,50  (unidade)</span>
+                                <a href="contato.html" class="order-btn">Pedir</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="docinhos">
+                        <img src="pote.jpg" 
+                             alt="Bolos de pote variados" 
+                             loading="lazy">
+                        <div class="card-content">
+                            <h3>Bolos de Pote</h3>
+                            <p>Deliciosos bolos em porções individuais, perfeitos para festas e eventos.</p>
+                            <div class="product-features">
+                                <span class="feature-tag">Variedade</span>
+                                <span class="feature-tag">Individual</span>
+                            </div>
+                            <div class="product-action">
+                                <span class="price">R$ 17,50 (unidade)</span>
+                                <a href="contato.html" class="order-btn">Encomendar</a>
+                            </div>
+                        </div>
+                    </article>
+
+                   
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Personalização -->
+        <section class="customization-section">
+            <div class="container">
+                <div class="customization-content">
+                    <h2>Produtos Personalizados</h2>
+                    <p>Trabalhamos com encomendas personalizadas para tornar seu evento ainda mais especial. Entre em contato conosco e conte-nos sobre sua ideia!</p>
+                    
+                    <div class="customization-features">
+                        <div class="custom-feature">
+                            <i class="fas fa-palette" aria-hidden="true"></i>
+                            <h3>Cores Personalizadas</h3>
+                            <p>Adaptamos as cores dos nossos produtos ao tema do seu evento</p>
+                        </div>
+                        
+                        <div class="custom-feature">
+                            <i class="fas fa-pen-fancy" aria-hidden="true"></i>
+                            <h3>Mensagens Especiais</h3>
+                            <p>Adicionamos mensagens e nomes personalizados em nossos doces</p>
+                        </div>
+                        
+                        <div class="custom-feature">
+                            <i class="fas fa-birthday-cake" aria-hidden="true"></i>
+                            <h3>Temas Exclusivos</h3>
+                            <p>Criamos produtos com temas específicos para sua celebração</p>
+                        </div>
+                    </div>
+                    
+                    <div class="cta-section">
+                        <a href="contato.html" class="cta-button">
+                            Faça Seu Pedido Personalizado
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Informações sobre Entregas -->
+        <section class="delivery-info">
+            <div class="container">
+                <h2>Informações de Entrega</h2>
+                <div class="delivery-grid">
+                    <div class="delivery-card">
+                        <i class="fas fa-store" aria-hidden="true"></i>
+                        <h3>Retirada na Loja</h3>
+                        <p>Retire seus produtos fresquinhos diretamente em nossa loja física</p>
+                        <span class="delivery-price">Gratuito</span>
+                    </div>
+                    
+                    <div class="delivery-card">
+                        <i class="fas fa-motorcycle" aria-hidden="true"></i>
+                        <h3>Delivery</h3>
+                        <p>Entregamos em toda a região com produtos sempre frescos</p>
+                        <span class="delivery-price">A partir de R$ 8,00</span>
+                    </div>
+                    
+                    <div class="delivery-card">
+                        <i class="fas fa-clock" aria-hidden="true"></i>
+                        <h3>Prazo de Entrega</h3>
+                        <p>Produtos simples: 24-48h<br>Produtos personalizados: 3-5 dias</p>
+                        <span class="delivery-price">Consulte prazos</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ - Informações finais -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <p>&copy; 2025 Jardim Confeitaria Artesanal — Feito com carinho.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript para interatividade e acessibilidade -->
+    <script src="script.js"></script>
+</body>
+</html>

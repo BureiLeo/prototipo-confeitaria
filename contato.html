@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entre em Contato - Jardim Confeitaria Artesanal</title>
+    <meta name="description" content="Entre em contato com a Jardim Confeitaria Artesanal. Faça seu pedido personalizado, visite nossa loja ou fale conosco.">
+    
+    <!-- Importação das fontes do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo-jardim.png">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="loaded">
+    <!-- PAINEL DE ACESSIBILIDADE -->
+    <div id="accessibility-panel" class="accessibility-panel" role="region" aria-label="Ferramentas de Acessibilidade">
+        <button id="accessibility-toggle" class="accessibility-toggle" aria-label="Abrir ferramentas de acessibilidade" title="Acessibilidade">
+            <i class="fas fa-universal-access" aria-hidden="true"></i>
+        </button>
+        
+        <div id="accessibility-menu" class="accessibility-menu" style="display: none;">
+            <h3>Acessibilidade</h3>
+            
+            <div class="accessibility-options">
+                <button id="high-contrast-btn" class="accessibility-btn" aria-pressed="false">
+                    <i class="fas fa-adjust" aria-hidden="true"></i>
+                    <span>Alto Contraste</span>
+                </button>
+                
+                <button id="increase-font-btn" class="accessibility-btn">
+                    <i class="fas fa-plus" aria-hidden="true"></i>
+                    <span>Aumentar Fonte</span>
+                </button>
+                
+                <button id="decrease-font-btn" class="accessibility-btn">
+                    <i class="fas fa-minus" aria-hidden="true"></i>
+                    <span>Diminuir Fonte</span>
+                </button>
+                
+                <button id="reset-font-btn" class="accessibility-btn">
+                    <i class="fas fa-undo" aria-hidden="true"></i>
+                    <span>Resetar Fonte</span>
+                </button>
+                
+                <button id="underline-links-btn" class="accessibility-btn" aria-pressed="false">
+                    <i class="fas fa-underline" aria-hidden="true"></i>
+                    <span>Sublinhar Links</span>
+                </button>
+            </div>
+            
+            <button id="reset-all-btn" class="reset-all-btn">
+                <i class="fas fa-refresh" aria-hidden="true"></i>
+                Resetar Tudo
+            </button>
+        </div>
+    </div>
+    <!-- CABEÇALHO - Aplicação de conceitos de usabilidade com navegação clara -->
+    <header class="header" role="banner">
+        <nav class="nav-container" aria-label="Navegação principal">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html" aria-label="Voltar ao início">
+                    <img src="logo-jardim.png" alt="Jardim Confeitaria Artesanal - Logo" loading="eager">
+                </a>
+            </div>
+            
+            <!-- Menu de navegação - UX: menu intuitivo e acessível -->
+            <ul class="nav-menu" role="list">
+                <li><a href="index.html" aria-label="Ir para o início">Início</a></li>
+                <li><a href="sobre.html" aria-label="Ir para sobre nós">Sobre</a></li>
+                <li><a href="produtos.html" aria-label="Ir para nossos produtos">Produtos</a></li>
+                <li><a href="contato.html" aria-label="Ir para contato" class="active">Contato</a></li>
+            </ul>
+            
+            <!-- Menu mobile - Responsividade -->
+            <button class="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL DA PÁGINA CONTATO -->
+    <main class="page-content">
+        <!-- Breadcrumb para navegação - Acessibilidade -->
+        <nav class="breadcrumb" aria-label="Navegação estrutural">
+            <div class="container">
+                <a href="index.html">Início</a>
+                <span aria-hidden="true">/</span>
+                <span aria-current="page">Contato</span>
+            </div>
+        </nav>
+
+        <!-- Hero da página Contato -->
+        <section class="page-hero contact-hero">
+            <div class="container">
+                <div class="page-hero-content">
+                    <h1>Entre em Contato</h1>
+                    <p class="page-subtitle">Estamos prontos para atender você e fazer seu evento ainda mais especial</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO CONTATO PRINCIPAL - Conversão e informações -->
+        <section class="contact-main">
+            <div class="container">
+                <div class="contact-content">
+                    <!-- Informações de contato - Acessibilidade: links semânticos -->
+                    <div class="contact-info-detailed">
+                        <h2>Visite nossa loja ou fale conosco</h2>
+                        <p>Estamos sempre prontos para atender você com carinho e atenção. Venha conhecer nossa loja física ou entre em contato através dos nossos canais digitais.</p>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                <div class="contact-details">
+                                    <h3>Endereço</h3>
+                                    <span>Rua Alm. Dídio Costa, 6268  - Centro<br>Guarapuava, PR - CEP: 85065-000</span>
+                                    <p>Nossa loja física fica no coração da cidade, com fácil acesso e estacionamento disponível.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                                <div class="contact-details">
+                                    <h3>WhatsApp</h3>
+                                    <a href="https://wa.me/5542988388712" target="_blank" rel="noopener noreferrer" 
+                                       aria-label="Falar conosco pelo WhatsApp">
+                                       (42) 8838-8712
+                                    </a>
+                                    <p>Nosso canal principal para pedidos e dúvidas. Respondemos rapidamente!</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <i class="fab fa-instagram" aria-hidden="true"></i>
+                                <div class="contact-details">
+                                    <h3>Instagram</h3>
+                                    <a href="https://instagram.com/confeitariajardim" target="_blank" rel="noopener noreferrer"
+                                       aria-label="Seguir no Instagram">
+                                       @confeitariajardim
+                                    </a>
+                                    <p>Acompanhe nossos produtos do dia e novidades nas nossas redes sociais.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                                <div class="contact-details">
+                                    <h3>E-mail</h3>
+                                    <a href="mailto:contato.jardimconfeitaria@gmail.com" 
+                                       aria-label="Enviar email">
+                                       contato.jardimconfeitaria@gmail.com
+                                    </a>
+                                    <p>Para orçamentos detalhados e parcerias comerciais.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Formulário de contato - Acessibilidade: labels associados -->
+                    <div class="contact-form-section">
+                        <form class="contact-form" action="#" method="POST" novalidate>
+                            <h2>Faça seu orçamento</h2>
+                            <p>Preencha o formulário abaixo e entraremos em contato o mais breve possível com todas as informações que você precisa.</p>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="nome">Nome completo *</label>
+                                    <input type="text" id="nome" name="nome" required 
+                                           aria-describedby="nome-error">
+                                    <span id="nome-error" class="error-message" role="alert"></span>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="email">E-mail</label>
+                                    <input type="email" id="email" name="email" 
+                                           aria-describedby="email-error">
+                                    <span id="email-error" class="error-message" role="alert"></span>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="telefone">Telefone/WhatsApp *</label>
+                                    <input type="tel" id="telefone" name="telefone" required 
+                                           placeholder="(XX) XXXXX-XXXX"
+                                           aria-describedby="telefone-error">
+                                    <span id="telefone-error" class="error-message" role="alert"></span>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="evento">Tipo de evento</label>
+                                    <select id="evento" name="evento" aria-describedby="evento-error">
+                                        <option value="">Selecione o tipo de evento</option>
+                                        <option value="aniversario">Aniversário</option>
+                                        <option value="casamento">Casamento</option>
+                                        <option value="formatura">Formatura</option>
+                                        <option value="corporativo">Evento Corporativo</option>
+                                        <option value="batizado">Batizado/Primeira Comunhão</option>
+                                        <option value="outros">Outros</option>
+                                    </select>
+                                    <span id="evento-error" class="error-message" role="alert"></span>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="data">Data do evento</label>
+                                    <input type="date" id="data" name="data" 
+                                           aria-describedby="data-error">
+                                    <span id="data-error" class="error-message" role="alert"></span>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="pessoas">Número de pessoas</label>
+                                    <input type="number" id="pessoas" name="pessoas" min="1" 
+                                           placeholder="Ex: 50"
+                                           aria-describedby="pessoas-error">
+                                    <span id="pessoas-error" class="error-message" role="alert"></span>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="mensagem">Sua mensagem *</label>
+                                <textarea id="mensagem" name="mensagem" rows="5" required
+                                          placeholder="Conte-nos sobre seu evento, produtos desejados, preferências especiais, ou qualquer outra informação importante..."
+                                          aria-describedby="mensagem-error"></textarea>
+                                <span id="mensagem-error" class="error-message" role="alert"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="newsletter" name="newsletter">
+                                    <span class="checkmark"></span>
+                                    Quero receber novidades e promoções por e-mail
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="submit-button">
+                                Enviar mensagem
+                                <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                            </button>
+                            
+                            <p class="form-note">* campos obrigatórios</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Horário de Funcionamento -->
+        <section class="opening-hours">
+            <div class="container">
+                <h2>Horário de Funcionamento</h2>
+                <div class="hours-grid">
+                    <div class="hours-card">
+                        <h3>Loja Física</h3>
+                        <div class="schedule">
+                            <div class="day-hours">
+                                <span class="day">Terça a Sábado</span>
+                                <span class="hours">09:00 - 19:00</span>
+                            </div>
+                            
+                            <div class="day-hours">
+                                <span class="day">Domingo</span>
+                                <span class="hours">fechado</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hours-card">
+                        <h3>Atendimento Online</h3>
+                        <div class="schedule">
+                            <div class="day-hours">
+                                <span class="day">WhatsApp</span>
+                                <span class="hours">09:00 - 18:00</span>
+                            </div>
+                            <div class="day-hours">
+                                <span class="day">Instagram</span>
+                                <span class="hours">24 horas</span>
+                            </div>
+                            <div class="day-hours">
+                                <span class="day">E-mail</span>
+                                <span class="hours">24 horas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Localização com Mapa -->
+        <section class="location-map">
+            <div class="container">
+                <h2>Nossa Localização</h2>
+                <div class="map-content">
+                    <div class="map-info">
+                        <h3>Como Chegar</h3>
+                        <p>Estamos localizados no centro de Guarapuava, com fácil acesso por transporte público e particular.</p>
+                        
+                        <div class="location-features">
+                            <div class="location-feature">
+                                <i class="fas fa-car" aria-hidden="true"></i>
+                                <span>Estacionamento gratuito na rua</span>
+                            </div>
+                            <div class="location-feature">
+                                <i class="fas fa-bus" aria-hidden="true"></i>
+                                <span>Próximo ao ponto de ônibus central</span>
+                            </div>
+                            <div class="location-feature">
+                                <i class="fas fa-wheelchair" aria-hidden="true"></i>
+                                <span>Acesso facilitado para cadeirantes</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="map-placeholder">
+                        <!-- Aqui seria integrado um mapa real (Google Maps, etc.) -->
+                        <div class="map-frame">
+                            <i class="fas fa-map-marked-alt" aria-hidden="true"></i>
+                            <p>Rua Alm. Dídio Costa, 6268 - Centro<br>Guarapuava, PR</p>
+                            <a href="https://maps.google.com/maps?q=Rua+Alm.+D%C3%ADdio+Costa,+6268+-+Centro,+Guarapuava,+PR" 
+                               target="_blank" rel="noopener noreferrer" class="map-link">
+                               Ver no Google Maps
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container">
+                <h2>Perguntas Frequentes</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3>Com quantos dias de antecedência devo fazer meu pedido?</h3>
+                        <p>Para produtos simples, recomendamos 24-48 horas. Para bolos personalizados e grandes quantidades, é ideal encomendar com 3-5 dias de antecedência.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>Vocês fazem entregas?</h3>
+                        <p>Sim! Fazemos entregas em toda Guarapuava e região. A taxa varia conforme a distância, começando em R$ 8,00.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>Posso personalizar cores e decorações?</h3>
+                        <p>Claro! Adoramos criar produtos únicos. Entre em contato conosco com sua ideia e faremos um orçamento personalizado.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>Vocês trabalham com produtos sem açúcar ou veganos?</h3>
+                        <p>Sim, temos opções especiais para diferentes necessidades alimentares. Consulte-nos sobre disponibilidade e opções.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ - Informações finais -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <p>&copy; 2025 Jardim Confeitaria Artesanal — Feito com carinho.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript para interatividade e acessibilidade -->
+    <script src="script.js"></script>
+</body>
+</html>

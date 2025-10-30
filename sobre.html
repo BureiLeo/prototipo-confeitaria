@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossa História - Jardim Confeitaria Artesanal</title>
+    <meta name="description" content="Conheça a história da Jardim Confeitaria Artesanal, desde o início na pandemia até nossa loja física atual.">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/png" href="logo-jardim.png">
+    
+    <!-- Importação das fontes do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="loaded">
+    <!-- PAINEL DE ACESSIBILIDADE -->
+    <div id="accessibility-panel" class="accessibility-panel" role="region" aria-label="Ferramentas de Acessibilidade">
+        <button id="accessibility-toggle" class="accessibility-toggle" aria-label="Abrir ferramentas de acessibilidade" title="Acessibilidade">
+            <i class="fas fa-universal-access" aria-hidden="true"></i>
+        </button>
+        
+        <div id="accessibility-menu" class="accessibility-menu" style="display: none;">
+            <h3>Acessibilidade</h3>
+            
+            <div class="accessibility-options">
+                <button id="high-contrast-btn" class="accessibility-btn" aria-pressed="false">
+                    <i class="fas fa-adjust" aria-hidden="true"></i>
+                    <span>Alto Contraste</span>
+                </button>
+                
+                <button id="increase-font-btn" class="accessibility-btn">
+                    <i class="fas fa-plus" aria-hidden="true"></i>
+                    <span>Aumentar Fonte</span>
+                </button>
+                
+                <button id="decrease-font-btn" class="accessibility-btn">
+                    <i class="fas fa-minus" aria-hidden="true"></i>
+                    <span>Diminuir Fonte</span>
+                </button>
+                
+                <button id="reset-font-btn" class="accessibility-btn">
+                    <i class="fas fa-undo" aria-hidden="true"></i>
+                    <span>Resetar Fonte</span>
+                </button>
+                
+                <button id="underline-links-btn" class="accessibility-btn" aria-pressed="false">
+                    <i class="fas fa-underline" aria-hidden="true"></i>
+                    <span>Sublinhar Links</span>
+                </button>
+            </div>
+            
+            <button id="reset-all-btn" class="reset-all-btn">
+                <i class="fas fa-refresh" aria-hidden="true"></i>
+                Resetar Tudo
+            </button>
+        </div>
+    </div>
+    <!-- CABEÇALHO - Aplicação de conceitos de usabilidade com navegação clara -->
+    <header class="header" role="banner">
+        <nav class="nav-container" aria-label="Navegação principal">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html" aria-label="Voltar ao início">
+                    <img src="logo-jardim.png" alt="Jardim Confeitaria Artesanal - Logo" loading="eager">
+                </a>
+            </div>
+            
+            <!-- Menu de navegação - UX: menu intuitivo e acessível -->
+            <ul class="nav-menu" role="list">
+                <li><a href="index.html" aria-label="Ir para o início">Início</a></li>
+                <li><a href="sobre.html" aria-label="Ir para sobre nós" class="active">Sobre</a></li>
+                <li><a href="produtos.html" aria-label="Ir para nossos produtos">Produtos</a></li>
+                <li><a href="contato.html" aria-label="Ir para contato">Contato</a></li>
+            </ul>
+            
+            <!-- Menu mobile - Responsividade -->
+            <button class="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL DA PÁGINA SOBRE -->
+    <main class="page-content">
+        <!-- Breadcrumb para navegação - Acessibilidade -->
+        <nav class="breadcrumb" aria-label="Navegação estrutural">
+            <div class="container">
+                <a href="index.html">Início</a>
+                <span aria-hidden="true">/</span>
+                <span aria-current="page">Sobre</span>
+            </div>
+        </nav>
+
+        <!-- Hero da página Sobre -->
+        <section class="page-hero about-hero">
+            <div class="container">
+                <div class="page-hero-content">
+                    <h1>Nossa História</h1>
+                    <p class="page-subtitle">Uma jornada de amor, dedicação e sabores únicos</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO SOBRE NÓS - Storytelling e conexão emocional -->
+        <section class="about-detailed">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>Como Tudo Começou</h2>
+                        <p>A Jardim Confeitaria nasceu em um momento difícil, pouco antes da pandemia. Buscando uma nova fonte de renda, começamos vendendo doces caseiros com muito amor e dedicação em cada receita.</p>
+                        
+                        <p>No início, foi desafiador divulgar nosso trabalho. Começamos pequeno, vendendo para amigos e familiares, cada doce feito com o carinho de uma receita de família passada através das gerações.</p>
+                        
+                        <p>Durante a pandemia, algo mágico aconteceu. A confeitaria cresceu muito e se tornou essencial para nossa família, não apenas como fonte de renda, mas como nossa paixão e propósito de vida.</p>
+                    </div>
+                    
+                    <!-- Imagem da confeitaria - Acessibilidade: alt descritivo -->
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Interior aconchegante da Jardim Confeitaria com doces artesanais expostos" 
+                             loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nossa Missão e Valores -->
+        <section class="mission-values">
+            <div class="container">
+                <h2>Nossos Valores</h2>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <i class="fas fa-heart" aria-hidden="true"></i>
+                        <h3>Feito com Amor</h3>
+                        <p>Cada doce é preparado com carinho e dedicação, como se fosse para nossa própria família.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <i class="fas fa-leaf" aria-hidden="true"></i>
+                        <h3>Ingredientes Naturais</h3>
+                        <p>Utilizamos apenas ingredientes selecionados e de alta qualidade em todas as nossas receitas.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <i class="fas fa-star" aria-hidden="true"></i>
+                        <h3>Qualidade Garantida</h3>
+                        <p>Nosso compromisso é entregar sempre o melhor produto, fresco e delicioso.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <i class="fas fa-handshake" aria-hidden="true"></i>
+                        <h3>Tradição e Inovação</h3>
+                        <p>Respeitamos receitas tradicionais enquanto criamos novos sabores para surpreender.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nossa Loja Física -->
+        <section class="our-store">
+            <div class="container">
+                <div class="store-content">
+                    <div class="store-text">
+                        <h2>Nossa Loja Física</h2>
+                        <p>Hoje vivemos uma nova fase com nossa loja física, que é a vitrine do nosso trabalho. Um espaço aconchegante onde você pode sentir o aroma dos doces fresquinhos e conhecer de perto todo carinho que colocamos em cada produto.</p>
+                        
+                        <p>Nossa loja foi pensada para ser um ambiente acolhedor, onde cada cliente se sinta especial e possa vivenciar a experiência completa da Jardim Confeitaria.</p>
+                        
+                        <div class="store-features">
+                            <div class="feature">
+                                <i class="fas fa-coffee" aria-hidden="true"></i>
+                                <span>Espaço para degustação</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-eye" aria-hidden="true"></i>
+                                <span>Produção à vista</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-shopping-bag" aria-hidden="true"></i>
+                                <span>Produtos para levar</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="store-image">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Fachada acolhedor da Jardim Confeitaria com vitrine de doces" 
+                             loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nosso Futuro -->
+        <section class="our-future">
+            <div class="container">
+                <div class="future-content">
+                    <h2>Nosso Futuro</h2>
+                    <p>Nosso objetivo é continuar crescendo e encantando com produtos artesanais feitos com dedicação. Queremos expandir nossa família de clientes satisfeitos e continuar inovando, sempre mantendo a qualidade e o carinho que nos trouxeram até aqui.</p>
+                    
+                    <p>Planejamos ampliar nossa linha de produtos, oferecer mais opções personalizadas e quem sabe, no futuro, abrir novas unidades para levar nossa paixão pelos doces artesanais para ainda mais pessoas.</p>
+                    
+                    <div class="cta-section">
+                        <h3>Faça Parte da Nossa História</h3>
+                        <p>Venha conhecer nossa loja e experimentar nossos doces. Cada cliente é especial para nós!</p>
+                        <a href="contato.html" class="cta-button">
+                            Visite Nossa Loja
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PREVIEW DAS OUTRAS SEÇÕES -->
+        <section class="preview-sections">
+            <div class="container">
+                <div class="preview-grid">
+                    <a href="index.html" class="preview-card">
+                        <div class="preview-content">
+                            <i class="fas fa-home" aria-hidden="true"></i>
+                            <h3>Página Inicial</h3>
+                            <p>Volte ao início e conheça nossa confeitaria artesanal</p>
+                        </div>
+                    </a>
+                    
+                    <a href="produtos.html" class="preview-card">
+                        <div class="preview-content">
+                            <i class="fas fa-birthday-cake" aria-hidden="true"></i>
+                            <h3>Nossos Produtos</h3>
+                            <p>Descubra nossa variedade de doces e produtos artesanais</p>
+                        </div>
+                    </a>
+                    
+                    <a href="contato.html" class="preview-card">
+                        <div class="preview-content">
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                            <h3>Entre em Contato</h3>
+                            <p>Fale conosco e faça seu pedido personalizado</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ - Informações finais -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <p>&copy; 2025 Jardim Confeitaria Artesanal — Feito com carinho.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript para interatividade e acessibilidade -->
+    <script src="script.js"></script>
+</body>
+</html>
